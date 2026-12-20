@@ -1,0 +1,11 @@
+Model,Fitur,Akurasi,Balanced Accuracy,F1 Label 1,Presisi Label 1,Recall Label 1,ROC AUC
+Baseline Mayoritas,9 Parameter,0.6107,0.5,0.0,0.0,0.0,0.5
+Regresi Logistik (Default),pH saja (Opsi A),0.6107,0.5,0.0,0.0,0.0,0.532
+Regresi Logistik (Balanced),pH saja (Opsi A),0.5542,0.5341,0.4363,0.4297,0.4431,0.532
+Regresi Logistik (Default),9 Parameter (Opsi B),0.6107,0.5,0.0,0.0,0.0,0.4654
+Regresi Logistik (Balanced),9 Parameter (Opsi B),0.4656,0.4623,0.3945,0.3529,0.4471,0.4656
+Random Forest (Default),pH saja (Opsi A),0.5481,0.5085,0.3621,0.4019,0.3294,0.5157
+Random Forest (Balanced),pH saja (Opsi A),0.5466,0.5072,0.3613,0.4,0.3294,0.518
+Random Forest (Default),9 Parameter (Opsi B),0.6672,0.6031,0.4233,0.6504,0.3137,0.6984
+Random Forest (Balanced),9 Parameter (Opsi B),0.6763,0.6426,0.5411,0.6039,0.4902,0.7093
+Random Forest (Terpilih),9 Parameter (Opsi B),0.6809,0.6542,0.5655,0.6018,0.5333,0.7142
