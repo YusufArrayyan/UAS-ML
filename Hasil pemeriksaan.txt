@@ -1,0 +1,35 @@
+SHA-256 d12c1c95fc3eb378cbf7fe250b29daa1cac23199a1552932d12efbcdc179ec79
+Dimensi (3276, 10) Duplikat 0
+ph                 491
+Hardness             0
+Solids               0
+Chloramines          0
+Sulfate            781
+Conductivity         0
+Organic_carbon       0
+Trihalomethanes    162
+Turbidity            0
+Potability           0
+dtype: int64
+Baris lengkap 2011
+Distribusi label {0: 1998, 1: 1278}
+Latih 1965 {0: 1198, 1: 767}
+Validasi 655 {0: 400, 1: 255}
+Uji 656 {0: 400, 1: 256}
+Latih lengkap 1212
+Median pH {0: 7.0699, 1: 7.0339}
+Tiga kuartil pH Potability      
+0           0.25    6.095
+            0.50    7.070
+            0.75    8.170
+1           0.25    6.277
+            0.50    7.034
+            0.75    7.951
+Name: ph, dtype: float64
+Data latih kosong {'ph': 288, 'Hardness': 0, 'Solids': 0, 'Chloramines': 0, 'Sulfate': 465, 'Conductivity': 0, 'Organic_carbon': 0, 'Trihalomethanes': 99, 'Turbidity': 0}
+Median latih: {'ph': 7.0514, 'Hardness': 196.7751, 'Solids': 20574.3643, 'Chloramines': 7.109, 'Sulfate': 333.1109, 'Conductivity': 424.4612, 'Organic_carbon': 14.2527, 'Trihalomethanes': 66.6376, 'Turbidity': 3.9593}
+Lulus: ID unik, label tetap, fitur lengkap, parameter hanya dari latih.
+Pembanding mayoritas pada validasi
+Akurasi 0.6107
+Balanced accuracy 0.5
+F1 label 1 0.0
