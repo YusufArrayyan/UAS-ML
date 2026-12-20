@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f4" />
+  <meta name="description" content="Kenali pola kualitas air bersama AquaLens. Eksplorasi sembilan parameter, pahami prediksi model, dan telusuri data pengukuran dengan jelas." />
+  <title>AquaLens — Prediksi Kualitas Air</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#analisis">Lewati ke analisis</a>
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#beranda" aria-label="AquaLens — Beranda">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+          </svg>
+        </div>
+        <span class="brand-name">AquaLens</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#cara-kerja">Cara kerja</a>
+        <a href="#analisis" data-open-tab="tab-info">Tentang model</a>
+      </nav>
+
+      <a class="header-cta" href="#analisis" data-open-tab="tab-cek">Mulai analisis <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="beranda" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="status-dot"></span> Pahami air melalui data</span>
+        <h1 id="hero-title">Air yang jernih.<br />Pemahaman yang<br /><span>lebih dalam.</span></h1>
+        <p class="hero-description">Kenali pola kualitas air dari parameter fisik dan kimianya. Ubah data pengukuran menjadi insight yang mudah dipahami bersama AquaLens.</p>
+        <div class="hero-actions">
+          <a class="primary-link" href="#analisis" data-open-tab="tab-cek">Eksplorasi sampel <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#cara-kerja">Lihat cara kerja <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footnote"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Data diproses langsung di browser Anda.</div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Ilustrasi tetes dan riak air dengan parameter pH dan komposisi mineral">
+        <div class="visual-topline"><span>AQUA / INSIGHT</span><span>01 — 09</span></div>
+        <svg class="water-art" viewBox="0 0 540 540" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="water-bg" cx=".38" cy=".3" r=".75"><stop stop-color="#edf5df"/><stop offset=".45" stop-color="#b6cec0"/><stop offset="1" stop-color="#5c8b7b"/></radialGradient>
+            <linearGradient id="water-line" x1="100" y1="50" x2="440" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".9"/><stop offset=".55" stop-color="#eff6e9" stop-opacity=".3"/><stop offset="1" stop-color="#285e50" stop-opacity=".6"/></linearGradient>
+            <radialGradient id="drop-fill" cx=".3" cy=".2" r=".9"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".5" stop-color="#e2efdf" stop-opacity=".2"/><stop offset="1" stop-color="#2e6558" stop-opacity=".6"/></radialGradient>
+            <clipPath id="water-clip"><circle cx="270" cy="270" r="223"/></clipPath>
+          </defs>
+          <circle cx="270" cy="270" r="247" stroke="#829c88" stroke-opacity=".2" stroke-dasharray="2 8"/>
+          <circle cx="270" cy="270" r="223" fill="url(#water-bg)"/>
+          <g clip-path="url(#water-clip)" stroke="url(#water-line)" stroke-width="1.5">
+            <ellipse cx="276" cy="322" rx="40" ry="20"/><ellipse cx="276" cy="322" rx="62" ry="32"/><ellipse cx="276" cy="322" rx="85" ry="45"/><ellipse cx="276" cy="322" rx="110" ry="60"/><ellipse cx="276" cy="322" rx="137" ry="78"/><ellipse cx="276" cy="322" rx="165" ry="99"/><ellipse cx="276" cy="322" rx="195" ry="124"/><ellipse cx="276" cy="322" rx="227" ry="153"/><ellipse cx="276" cy="322" rx="261" ry="186"/><ellipse cx="276" cy="322" rx="297" ry="224"/><ellipse cx="276" cy="322" rx="336" ry="266"/>
+          </g>
+          <path class="water-drop" d="M276 156C264 175 235 205 235 232a41 41 0 0 0 82 0c0-27-29-57-41-76Z" fill="url(#drop-fill)" stroke="#eff7e9" stroke-opacity=".8"/>
+          <path d="M253 226c0-12 8-25 15-34" stroke="white" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="81" cy="149" r="4" fill="#537a66"/><circle cx="469" cy="397" r="4" fill="#537a66"/>
+        </svg>
+        <div class="float-label float-ph"><span class="label-symbol">pH</span><div><strong>Keseimbangan pH</strong><span>Kenali tingkat keasaman</span></div></div>
+        <div class="float-label float-mineral"><span class="label-symbol">≈</span><div><strong>Komposisi mineral</strong><span>Telusuri zat terlarut</span></div></div>
+        <div class="visual-bottomline"><span class="status-dot"></span> Perspektif baru untuk setiap tetes.</div>
+      </div>
+    </section>
+
+    <div class="feature-strip" aria-label="Keunggulan AquaLens">
+      <div><span class="feature-number">09</span><p><strong>Parameter air</strong><span>Satu gambaran menyeluruh</span></p></div>
+      <div><span class="feature-icon" aria-hidden="true">◉</span><p><strong>Hasil yang transparan</strong><span>Nilai asli &amp; median dibedakan</span></p></div>
+      <div><span class="feature-icon" aria-hidden="true">↗</span><p><strong>Langkah selanjutnya</strong><span>Prioritas pengukuran ulang</span></p></div>
+    </div>
+
+    <section id="cara-kerja" class="how-section" aria-labelledby="how-title">
+      <div class="section-intro"><span class="eyebrow">Sederhana, dari awal</span><h2 id="how-title">Dari sampel ke pemahaman.</h2><p>Tiga langkah untuk membaca data air dengan lebih jelas.</p></div>
+      <div class="steps-grid">
+        <article class="step"><span class="step-number">01</span><h3>Masukkan pengukuran</h3><p>Isi parameter air atau gunakan sampel contoh untuk mulai bereksplorasi.</p></article>
+        <article class="step"><span class="step-number">02</span><h3>Pahami hasilnya</h3><p>Lihat prediksi model dan kenali nilai yang digantikan oleh median data latih.</p></article>
+        <article class="step"><span class="step-number">03</span><h3>Tentukan prioritas</h3><p>Temukan parameter yang perlu diukur ulang untuk melengkapi data Anda.</p></article>
+      </div>
+    </section>
+
+    <section id="analisis" class="analysis-section" aria-labelledby="analysis-title">
+      <div class="analysis-heading"><div><span class="eyebrow">Ruang eksplorasi</span><h2 id="analysis-title">Mari kenali sampel Anda.</h2><p>Mulai dari contoh, atau masukkan hasil pengukuran sendiri.</p></div><span class="sim-pill"><span class="sim-dot"></span>Simulasi akademik</span></div>
+      <nav class="nav-tabs" role="tablist" aria-label="Mode analisis">
+        <button id="nav-cek" class="nav-tab active" role="tab" aria-selected="true" aria-controls="tab-cek" data-tab="tab-cek">Cek sampel <span>01</span></button>
+        <button id="nav-csv" class="nav-tab" role="tab" aria-selected="false" aria-controls="tab-csv" tabindex="-1" data-tab="tab-csv">Batch CSV <span>02</span></button>
+        <button id="nav-uji" class="nav-tab" role="tab" aria-selected="false" aria-controls="tab-uji" tabindex="-1" data-tab="tab-uji">Uji penanda <span>03</span></button>
+        <button id="nav-info" class="nav-tab" role="tab" aria-selected="false" aria-controls="tab-info" tabindex="-1" data-tab="tab-info">Info model <span>04</span></button>
+      </nav>
+    <!-- =================================================================== -->
+    <!-- TAB 1: CEK SAMPEL (MINIMAL TEXT, VISUAL FIRST)                      -->
+    <!-- =================================================================== -->
+    <section id="tab-cek" class="tab-panel active" role="tabpanel" aria-labelledby="nav-cek" tabindex="0">
+      <div class="split-workspace">
+        <!-- KIRI: FORM INPUT BERSIH -->
+        <section class="surface form-surface">
+          <div class="surface-head">
+            <div><span class="card-eyebrow">INPUT SAMPEL</span><h3 class="surface-title">Parameter air</h3></div>
+            <div class="head-actions">
+              <button type="button" id="btn-clear-all" class="btn-ghost-sm">Reset</button>
+            </div>
+          </div>
+
+          <p class="form-description">Pilih sampel contoh untuk mencoba analisis.</p>
+          <div id="preset-chips" class="preset-bar" aria-label="Sampel contoh"></div>
+
+          <div id="input-grid" class="fields-grid"></div>
+          <div class="form-footer"><span class="status-dot"></span><p>Hasil diperbarui otomatis. Kolom kosong menggunakan <strong>median data latih</strong>.</p></div>
+        </section>
+
+        <!-- KANAN: HASIL DIAGNOSTIK VISUAL -->
+        <aside class="aside-stack">
+          <div id="prediksi-card" class="surface verdict-surface" aria-live="polite" aria-atomic="true"></div>
+
+          <div id="insights-card" class="surface insights-surface"></div>
+
+          <details class="surface detail-surface">
+            <summary>Telusuri detail parameter <span class="micro-note">Nilai, median &amp; Z-score</span></summary>
+            <div class="surface-head compact">
+              <div class="pill-switch" role="group" aria-label="Tampilan detail">
+                <button type="button" class="pill-switch-btn active" aria-pressed="true" data-subtab="sub-transparansi">Nilai &amp; Median</button>
+                <button type="button" class="pill-switch-btn" aria-pressed="false" data-subtab="sub-zscore">Grafik Z-Score</button>
+              </div>
+              <span class="micro-note">9 Fitur</span>
+            </div>
+
+            <div id="sub-transparansi" class="subtab-panel active">
+              <div class="table-box">
+                <table class="tbl">
+                  <thead>
+                    <tr>
+                      <th>Parameter</th>
+                      <th>Sumber</th>
+                      <th class="num">Masuk</th>
+                      <th class="num">Median</th>
+                      <th class="num">Q1–Q3</th>
+                    </tr>
+                  </thead>
+                  <tbody id="detail-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div id="sub-zscore" class="subtab-panel">
+              <div class="legend-inline">
+                <span><i class="sw amber"></i>Median</span>
+                <span><i class="sw teal"></i>Diukur (−)</span>
+                <span><i class="sw blue"></i>Diukur (+)</span>
+              </div>
+              <div id="zscore-chart" class="svg-wrap"></div>
+              <div id="zona-notes" class="tags-wrap"></div>
+            </div>
+          </details>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: BATCH CSV                                                    -->
+    <!-- =================================================================== -->
+    <section id="tab-csv" class="tab-panel" role="tabpanel" aria-labelledby="nav-csv" tabindex="0">
+      <div class="panel-intro"><h3>Analisis banyak sampel sekaligus.</h3><p>Gunakan 15 sampel contoh atau unggah CSV, lalu unduh hasil analisisnya.</p></div>
+      <div class="surface">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <div class="seg" role="group">
+              <button type="button" class="seg-item active" data-batch-src="sample15">15 Sampel Contoh</button>
+              <button type="button" class="seg-item" data-batch-src="upload">Unggah CSV</button>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="toggle-penanda-batch" checked />
+              <span class="switch-ui"></span>
+              <span>Sorot median</span>
+            </label>
+          </div>
+          <button type="button" id="btn-export-batch" class="btn-solid">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Unduh CSV
+          </button>
+        </div>
+
+        <div id="upload-zone" class="dropzone hidden">
+          <input type="file" id="csv-file-input" accept=".csv" class="hidden" />
+          <div class="dropzone-row">
+            <div class="dropzone-info">
+              <strong>Tarik file CSV ke sini</strong>
+              <span>Kolom: <code>ph, Hardness, Solids, Chloramines, Sulfate, Conductivity, Organic_carbon, Trihalomethanes, Turbidity</code></span>
+            </div>
+            <div class="dropzone-btns">
+              <button type="button" id="btn-choose-csv" class="btn-solid">Pilih File</button>
+              <button type="button" id="btn-download-template" class="btn-outline">Template</button>
+            </div>
+          </div>
+          <div id="upload-filename" class="upload-tag hidden"></div>
+        </div>
+
+        <div id="batch-metrics" class="kpi-row kpi-3"></div>
+
+        <div class="table-box scroll-area">
+          <table class="tbl">
+            <thead id="batch-thead"></thead>
+            <tbody id="batch-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: UJI PENANDA (BAB 4.2)                                        -->
+    <!-- =================================================================== -->
+    <section id="tab-uji" class="tab-panel" role="tabpanel" aria-labelledby="nav-uji" tabindex="0">
+      <div class="panel-intro"><h3>Seberapa mudah mengenali nilai median?</h3><p>Bandingkan tampilan dengan dan tanpa penanda dalam dua sesi uji pengguna.</p></div>
+      <div class="surface">
+        <div class="uji-topbar">
+          <div class="uji-controls">
+            <div class="seg" role="group">
+              <button type="button" class="seg-item active" data-peserta="1">Peserta 1 (A→B)</button>
+              <button type="button" class="seg-item" data-peserta="2">Peserta 2 (B→A)</button>
+            </div>
+            <input type="text" id="nama-peserta" class="input-inline" placeholder="Nama / Inisial" aria-label="Nama atau inisial peserta" />
+            <div class="seg" role="group">
+              <button type="button" class="seg-item active" data-sesi="A">Sesi 1 · Set A</button>
+              <button type="button" class="seg-item" data-sesi="B">Sesi 2 · Set B</button>
+            </div>
+          </div>
+          <button type="button" id="btn-reset-uji" class="btn-outline">Reset</button>
+        </div>
+
+        <div class="timer-bar">
+          <div class="timer-left">
+            <span id="uji-mode-badge" class="mode-tag">Sesi 1 · Tanpa Penanda</span>
+            <span id="uji-selection-count" class="micro-note">Dipilih: <strong>0</strong></span>
+            <span class="micro-hint">Klik sel yang menurut Anda adalah angka median</span>
+          </div>
+          <div class="timer-right">
+            <div id="uji-timer-display" class="stopwatch">00:00.0</div>
+            <button type="button" id="btn-start-timer" class="btn-solid">Mulai</button>
+            <button type="button" id="btn-finish-sesi" class="btn-green">Selesai</button>
+          </div>
+        </div>
+
+        <div class="table-box">
+          <table class="tbl uji-tbl" id="uji-table">
+            <thead id="uji-thead"></thead>
+            <tbody id="uji-tbody"></tbody>
+          </table>
+        </div>
+
+        <div id="uji-score-panel" class="hidden" style="margin-top: 18px;">
+          <div class="surface-head compact">
+            <h3 class="surface-title">Skor Sesi</h3>
+            <label class="switch">
+              <input type="checkbox" id="toggle-kunci-uji" />
+              <span class="switch-ui"></span>
+              <span>Lihat kunci jawaban</span>
+            </label>
+          </div>
+          <div id="uji-score-kpis" class="kpi-row kpi-5"></div>
+        </div>
+
+        <div id="uji-summary-panel" class="hidden">
+          <div class="sep-line"></div>
+          <h3 class="surface-title" style="margin-bottom: 10px;">Ringkasan Peserta</h3>
+          <div class="table-box">
+            <table class="tbl">
+              <thead>
+                <tr>
+                  <th>Sesi</th>
+                  <th>Mode</th>
+                  <th class="num">Waktu</th>
+                  <th class="num">TP</th>
+                  <th class="num">FP</th>
+                  <th class="num">F1</th>
+                </tr>
+              </thead>
+              <tbody id="uji-summary-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="export-bar">
+            <input type="text" id="uji-catatan" class="input-inline wide" placeholder="Catatan singkat kendala peserta (opsional)..." aria-label="Catatan kendala peserta (opsional)" />
+            <div class="export-right">
+              <button type="button" id="btn-export-uji" class="btn-solid" disabled>Unduh Log CSV</button>
+              <span id="uji-export-hint" class="micro-note">Lengkapi 2 sesi &amp; nama</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 4: INFO MODEL                                                   -->
+    <!-- =================================================================== -->
+    <section id="tab-info" class="tab-panel" role="tabpanel" aria-labelledby="nav-info" tabindex="0">
+      <div class="panel-intro"><h3>Kenali model di balik hasilnya.</h3><p>Random Forest dengan sembilan parameter air. Jelajahi performa, bobot fitur, dan keterbatasannya.</p></div>
+      <div class="kpi-row kpi-4" style="margin-bottom: 18px;">
+        <div class="kpi-card">
+          <span class="kpi-lbl">Data Latih</span>
+          <strong class="kpi-num">1.965</strong>
+          <span class="kpi-sub">Sampel latih murni</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-lbl">Balanced Acc · Validasi</span>
+          <strong class="kpi-num">65,4%</strong>
+          <span class="kpi-sub">n = 655 · AUC 0,714</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-lbl">Balanced Acc · Uji</span>
+          <strong class="kpi-num">59,3%</strong>
+          <span class="kpi-sub">n = 656 · Evaluasi akhir</span>
+        </div>
+        <div class="kpi-card warn">
+          <span class="kpi-lbl">Error Saat pH Kosong</span>
+          <strong class="kpi-num">40,4%</strong>
+          <span class="kpi-sub">Naik dari 30,9%</span>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="surface">
+          <div class="surface-head compact">
+            <h2 class="surface-title">Bobot 9 Parameter</h2>
+            <span class="micro-note">Random Forest</span>
+          </div>
+          <div id="importance-chart" class="svg-wrap"></div>
+        </div>
+
+        <div class="surface">
+          <div class="surface-head compact">
+            <h2 class="surface-title">Zona Rawan Kesalahan</h2>
+            <span class="micro-note">Validasi n = 655</span>
+          </div>
+          <div class="risk-bars">
+            <div class="risk-item">
+              <div class="risk-top"><span>pH Kosong (n = 99)</span><strong>40,4% salah</strong></div>
+              <div class="bar-bg"><span style="width:40.4%;background:#d97706;"></span></div>
+            </div>
+            <div class="risk-item">
+              <div class="risk-top"><span>pH Netral 6,5–8,5 (n = 359)</span><strong>37,3% salah</strong></div>
+              <div class="bar-bg"><span style="width:37.3%;background:#d97706;"></span></div>
+            </div>
+            <div class="risk-item">
+              <div class="risk-top"><span>Sampel Lengkap (n = 395)</span><strong>30,9% salah</strong></div>
+              <div class="bar-bg"><span style="width:30.9%;background:#0d9488;"></span></div>
+            </div>
+            <div class="risk-item">
+              <div class="risk-top"><span>pH Basa &gt; 8,5 (n = 90)</span><strong>23,3% salah</strong></div>
+              <div class="bar-bg"><span style="width:23.3%;background:#059669;"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="surface" style="margin-top: 18px;">
+        <div class="surface-head compact">
+          <h2 class="surface-title">Perbandingan Model (Validasi)</h2>
+          <span class="micro-note">Baris hijau = model terpilih</span>
+        </div>
+        <div class="table-box">
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Fitur</th>
+                <th class="num">Akurasi</th>
+                <th class="num">B. Acc</th>
+                <th class="num">F1 (1)</th>
+                <th class="num">Presisi</th>
+                <th class="num">Recall</th>
+                <th class="num">AUC</th>
+              </tr>
+            </thead>
+            <tbody id="model-comp-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="surface" style="margin-top: 18px;">
+        <div class="surface-head compact">
+          <h2 class="surface-title">Grafik Evaluasi</h2>
+          <span class="micro-note">Notebook Pemodelan</span>
+        </div>
+        <div class="grid-2">
+          <figure class="fig-box">
+            <img src="Grafik/4 Perbandingan model validasi.png" alt="Perbandingan model validasi" loading="lazy" />
+          </figure>
+          <figure class="fig-box">
+            <img src="Grafik/6 Analisis kesalahan validasi.png" alt="Analisis kesalahan validasi" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+      <p class="academic-note"><span aria-hidden="true">ⓘ</span> AquaLens adalah simulasi pembelajaran machine learning. Prediksi merupakan label dataset, bukan penetapan keamanan air untuk dikonsumsi.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#beranda"><span class="brand-name">AquaLens<span class="brand-period">.</span></span></a><p>Data yang jelas. Pemahaman yang lebih baik.</p><a href="#beranda">Kembali ke atas ↑</a></footer>
+
+  <script src="js/model_data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
